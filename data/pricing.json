@@ -1,0 +1,13 @@
+{
+  "currency": "PKR",
+  "yearlyDiscountPercent": 20,
+  "yearlyUnits": 52,
+  "plans": [
+    { "id": "individual", "name": "Individual Therapy", "price": 2000, "unit": "hour", "popular": true, "description": "A personal space to understand yourself and move forward.", "features": ["One hour session", "Individual support", "Explore your goals", "Book on WhatsApp"] },
+    { "id": "couple", "name": "Couple Therapy", "price": 4000, "unit": "hour", "popular": true, "description": "Support for communication, connection, and shared challenges.", "features": ["One hour session", "Support for both partners", "Explore relationship goals", "Book on WhatsApp"] },
+    { "id": "aba", "name": "ABA Therapy", "price": 2000, "unit": "hour", "popular": true, "description": "Discuss behavioural support suited to your needs.", "features": ["One hour session", "Discuss individual needs", "Ask about the approach", "Book on WhatsApp"] },
+    { "id": "iq", "name": "IQ Assessment", "price": 10000, "unit": "week", "popular": true, "description": "Understand cognitive strengths through a planned assessment.", "features": ["Weekly pricing", "Discuss assessment scope", "Ask about availability", "Book on WhatsApp"] },
+    { "id": "personality", "name": "Personality Assessment", "price": 5000, "unit": "week", "popular": true, "description": "Explore patterns, strengths, and personal insight.", "features": ["Weekly pricing", "Discuss assessment scope", "Ask about the process", "Book on WhatsApp"] },
+    { "id": "online", "name": "Online Appointment", "price": 2000, "unit": "hour", "popular": true, "description": "Connect from a space where you feel comfortable.", "features": ["One hour session", "Online appointment", "Discuss your goals", "Book on WhatsApp"] }
+  ]
+}

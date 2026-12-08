@@ -1,0 +1,83 @@
+{
+  "pages": [
+    {
+      "path": "/services",
+      "status": 200
+    },
+    {
+      "path": "/book-a-session",
+      "status": 200
+    },
+    {
+      "path": "/stories/rewriting-success-on-his-own-terms",
+      "status": 200
+    },
+    {
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/stories",
+      "status": 200
+    },
+    {
+      "path": "/journal",
+      "status": 200
+    },
+    {
+      "path": "/stories/finding-balance-after-burnout",
+      "status": 200
+    },
+    {
+      "path": "/journal/learning-to-pause-without-guilt",
+      "status": 200
+    },
+    {
+      "path": "/legal/privacy-policy",
+      "status": 200
+    },
+    {
+      "path": "/legal/terms-of-use",
+      "status": 200
+    },
+    {
+      "path": "/404",
+      "status": 404
+    },
+    {
+      "path": "/stories/turning-down-the-noise",
+      "status": 200
+    },
+    {
+      "path": "/stories/finding-each-other-again",
+      "status": 200
+    },
+    {
+      "path": "/stories/starting-over-and-finding-herself-in-the-process",
+      "status": 200
+    },
+    {
+      "path": "/journal/what-makes-therapy-work",
+      "status": 200
+    },
+    {
+      "path": "/journal/the-art-of-slowing-down",
+      "status": 200
+    },
+    {
+      "path": "/journal/the-strength-in-letting-go",
+      "status": 200
+    },
+    {
+      "path": "/journal/listening-to-yourself-again",
+      "status": 200
+    }
+  ],
+  "broken": [],
+  "branding": [],
+  "internalLinks": 918
+}

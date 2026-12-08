@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.data/
+.dependency-install/
+.dependencies-backup/
+
+.env
+.env.local
+.env.*.local
+.content-source/

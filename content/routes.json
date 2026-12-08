@@ -1,0 +1,734 @@
+{
+  "/services": {
+    "name": "Services",
+    "pathname": "/services",
+    "options": {
+      "routeId": "yXcf8livs",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "5cfycp",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "194qfnd",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "dc0vwh",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/book-a-session": {
+    "name": "Booking",
+    "pathname": "/book-a-session",
+    "options": {
+      "routeId": "JQqwjslgT",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "1uhp6t1",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1uvpp0a",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "10jduft",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/stories/rewriting-success-on-his-own-terms": {
+    "name": "StoriesRewritingSuccessOnHisOwnTerms",
+    "pathname": "/stories/rewriting-success-on-his-own-terms",
+    "options": {
+      "routeId": "E0AxpTRgq",
+      "localeId": "default",
+      "pathVariables": {
+        "wfuqiv_0m": "rewriting-success-on-his-own-terms"
+      },
+      "breakpoints": [
+        {
+          "hash": "atl7jf",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vrzy4u",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "lt410l",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "URDB_9Wvy"
+    },
+    "title": "Rewriting success on his own terms. - My Framer Site",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/about": {
+    "name": "About",
+    "pathname": "/about",
+    "options": {
+      "routeId": "SENpfkTNW",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "vbqcq1",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vwcddt",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "1temucd",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/": {
+    "name": "Home",
+    "pathname": "/",
+    "options": {
+      "routeId": "augiA20Il",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "72rtr7",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1f5hb54",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "1ln1qcq",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/stories": {
+    "name": "Stories",
+    "pathname": "/stories",
+    "options": {
+      "routeId": "QQ7iXJ3ER",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "1tmqgia",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "13ga6si",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "dj4qhn",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/journal": {
+    "name": "Journal",
+    "pathname": "/journal",
+    "options": {
+      "routeId": "mOP4qjxd0",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "1f43kd3",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "o8l1gr",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "1e2xcd6",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/stories/finding-balance-after-burnout": {
+    "name": "StoriesFindingBalanceAfterBurnout",
+    "pathname": "/stories/finding-balance-after-burnout",
+    "options": {
+      "routeId": "E0AxpTRgq",
+      "localeId": "default",
+      "pathVariables": {
+        "wfuqiv_0m": "finding-balance-after-burnout"
+      },
+      "breakpoints": [
+        {
+          "hash": "atl7jf",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vrzy4u",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "lt410l",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "hmcWm5vEy"
+    },
+    "title": "Finding balance after burnout. - My Framer Site",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/journal/learning-to-pause-without-guilt": {
+    "name": "JournalLearningToPauseWithoutGuilt",
+    "pathname": "/journal/learning-to-pause-without-guilt",
+    "options": {
+      "routeId": "enT42eLt0",
+      "localeId": "default",
+      "pathVariables": {
+        "zGuknmKdQ": "learning-to-pause-without-guilt"
+      },
+      "breakpoints": [
+        {
+          "hash": "1cgvcd",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1dzvqo5",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "qbw3mo",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "ZkThqIdHp"
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/legal/privacy-policy": {
+    "name": "LegalPrivacyPolicy",
+    "pathname": "/legal/privacy-policy",
+    "options": {
+      "routeId": "tX7cRCL22",
+      "localeId": "default",
+      "pathVariables": {
+        "ifL8Ja9Wr": "privacy-policy"
+      },
+      "breakpoints": [
+        {
+          "hash": "18kwf7v",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "djpjf3",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "1ouxh2j",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "Wk53IrnSD"
+    },
+    "title": "Privacy Policy. - ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/legal/terms-of-use": {
+    "name": "LegalTermsOfUse",
+    "pathname": "/legal/terms-of-use",
+    "options": {
+      "routeId": "tX7cRCL22",
+      "localeId": "default",
+      "pathVariables": {
+        "ifL8Ja9Wr": "terms-of-use"
+      },
+      "breakpoints": [
+        {
+          "hash": "18kwf7v",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "djpjf3",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "1ouxh2j",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "PXeLcgtkk"
+    },
+    "title": "Terms of Use. - ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/404": {
+    "name": "NotFound",
+    "pathname": "/404",
+    "options": {
+      "routeId": "IevJ7eYCn",
+      "localeId": "default",
+      "breakpoints": [
+        {
+          "hash": "1r40ocq",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "sicsxl",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "15qpbdb",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ]
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/stories/turning-down-the-noise": {
+    "name": "StoriesTurningDownTheNoise",
+    "pathname": "/stories/turning-down-the-noise",
+    "options": {
+      "routeId": "E0AxpTRgq",
+      "localeId": "default",
+      "pathVariables": {
+        "wfuqiv_0m": "turning-down-the-noise"
+      },
+      "breakpoints": [
+        {
+          "hash": "atl7jf",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vrzy4u",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "lt410l",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "d_8XWFnPx"
+    },
+    "title": "Turning Down the Noise. - My Framer Site",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/stories/finding-each-other-again": {
+    "name": "StoriesFindingEachOtherAgain",
+    "pathname": "/stories/finding-each-other-again",
+    "options": {
+      "routeId": "E0AxpTRgq",
+      "localeId": "default",
+      "pathVariables": {
+        "wfuqiv_0m": "finding-each-other-again"
+      },
+      "breakpoints": [
+        {
+          "hash": "atl7jf",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vrzy4u",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "lt410l",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "Ih80owHtQ"
+    },
+    "title": "Finding each other again. - My Framer Site",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/stories/starting-over-and-finding-herself-in-the-process": {
+    "name": "StoriesStartingOverAndFindingHerselfInTheProcess",
+    "pathname": "/stories/starting-over-and-finding-herself-in-the-process",
+    "options": {
+      "routeId": "E0AxpTRgq",
+      "localeId": "default",
+      "pathVariables": {
+        "wfuqiv_0m": "starting-over-and-finding-herself-in-the-process"
+      },
+      "breakpoints": [
+        {
+          "hash": "atl7jf",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vrzy4u",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "lt410l",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "aTQWic7Jl"
+    },
+    "title": "Starting over and finding herself in the process. - My Framer Site",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/journal/what-makes-therapy-work": {
+    "name": "JournalWhatMakesTherapyWork",
+    "pathname": "/journal/what-makes-therapy-work",
+    "options": {
+      "routeId": "enT42eLt0",
+      "localeId": "default",
+      "pathVariables": {
+        "zGuknmKdQ": "what-makes-therapy-work"
+      },
+      "breakpoints": [
+        {
+          "hash": "1cgvcd",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1dzvqo5",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "qbw3mo",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "Z72wPNxpZ"
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/journal/the-art-of-slowing-down": {
+    "name": "JournalTheArtOfSlowingDown",
+    "pathname": "/journal/the-art-of-slowing-down",
+    "options": {
+      "routeId": "enT42eLt0",
+      "localeId": "default",
+      "pathVariables": {
+        "zGuknmKdQ": "the-art-of-slowing-down"
+      },
+      "breakpoints": [
+        {
+          "hash": "1cgvcd",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1dzvqo5",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "qbw3mo",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "z2_ReXAgw"
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/journal/the-strength-in-letting-go": {
+    "name": "JournalTheStrengthInLettingGo",
+    "pathname": "/journal/the-strength-in-letting-go",
+    "options": {
+      "routeId": "enT42eLt0",
+      "localeId": "default",
+      "pathVariables": {
+        "zGuknmKdQ": "the-strength-in-letting-go"
+      },
+      "breakpoints": [
+        {
+          "hash": "1cgvcd",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1dzvqo5",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "qbw3mo",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "FCopf5RIc"
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  },
+  "/journal/listening-to-yourself-again": {
+    "name": "JournalListeningToYourselfAgain",
+    "pathname": "/journal/listening-to-yourself-again",
+    "options": {
+      "routeId": "enT42eLt0",
+      "localeId": "default",
+      "pathVariables": {
+        "zGuknmKdQ": "listening-to-yourself-again"
+      },
+      "breakpoints": [
+        {
+          "hash": "1cgvcd",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "1dzvqo5",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "qbw3mo",
+          "mediaQuery": "(max-width: 809.98px)"
+        },
+        {
+          "hash": "lkcb1d",
+          "mediaQuery": "(min-width: 1200px)"
+        },
+        {
+          "hash": "vtru7o",
+          "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+        },
+        {
+          "hash": "16glfzb",
+          "mediaQuery": "(max-width: 809.98px)"
+        }
+      ],
+      "collectionItemId": "dULDUxT4a"
+    },
+    "title": "ClearPath",
+    "description": "Shafaq Iqbal is a modern website Framer template crafted for therapists, life coaches, and personal growth professionals. It’s ideal for creating calming, trustworthy websites with services, client stories, educational journals, and booking features."
+  }
+}

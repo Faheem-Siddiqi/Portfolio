@@ -1,0 +1,26 @@
+{
+  "origin": "https://clearpath-template.framer.website",
+  "pages": [
+    "/services",
+    "/book-a-session",
+    "/stories/rewriting-success-on-his-own-terms",
+    "/about",
+    "/",
+    "/stories",
+    "/journal",
+    "/stories/finding-balance-after-burnout",
+    "/journal/learning-to-pause-without-guilt",
+    "/legal/privacy-policy",
+    "/legal/terms-of-use",
+    "/404",
+    "/stories/turning-down-the-noise",
+    "/stories/finding-each-other-again",
+    "/stories/starting-over-and-finding-herself-in-the-process",
+    "/journal/what-makes-therapy-work",
+    "/journal/the-art-of-slowing-down",
+    "/journal/the-strength-in-letting-go",
+    "/journal/listening-to-yourself-again"
+  ],
+  "assets": 360,
+  "errors": []
+}

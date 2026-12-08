@@ -1,0 +1,2 @@
+import{t as e}from"/assets/framerusercontent.com/sites/6K7B6IyoNaiKRAgbPLwRU/rolldown-runtime.Bi-D_2cA.mjs";import{o as t,s as n}from"/assets/framerusercontent.com/sites/6K7B6IyoNaiKRAgbPLwRU/react.BgZEIVeh.mjs";function r(e){return n=>/*#__PURE__*/ t(e,{...n,style:{...n.style,columnCount:4,columnGap:`16px`,textIndent:`calc(20% + 16px)`}})}function i(){return(i=e((()=>{n()})))()}export{r as n,i as t};
+//# sourceMappingURL=TextIndent.B98p3GFN.mjs.map
